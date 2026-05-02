@@ -1,0 +1,64 @@
+/* CONTAINER */
+.chatlist-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* CHAT CARD */
+.chat-card {
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.02);
+  transition: 0.2s ease;
+}
+
+.chat-card:hover {
+  background: rgba(34, 211, 238, 0.08);
+}
+
+/* ROW */
+.chat-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* AVATAR */
+.chat-avatar {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.chat-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ONLINE DOT */
+.online-dot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22c55e;
+  border: 2px solid #0f172a;
+}
+
+/* NAME */
+.chat-name {
+  color: #e5e7eb;
+  font-size: 14px;
+  font-weight: 500;
+  max-width: 160px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

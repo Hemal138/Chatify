@@ -1,0 +1,89 @@
+/* HEADER CONTAINER */
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* LEFT SIDE */
+.profile-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* AVATAR */
+.avatar-wrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.avatar-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* HOVER OVERLAY */
+.avatar-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.avatar-wrapper:hover .avatar-overlay {
+  opacity: 1;
+}
+
+/* USER INFO */
+.user-info h3 {
+  font-size: 14px;
+  color: #e5e7eb;
+  max-width: 140px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-info p {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+/* RIGHT SIDE ACTIONS */
+.profile-actions {
+  display: flex;
+  gap: 14px;
+}
+
+/* BUTTONS */
+.profile-actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+  transition: 0.2s ease;
+}
+
+.profile-actions button:hover {
+  color: #e5e7eb;
+}
+
+/* ICON SIZE CONTROL */
+.profile-actions svg {
+  width: 18px;
+  height: 18px;
+}
